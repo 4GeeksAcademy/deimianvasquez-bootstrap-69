@@ -1,0 +1,28 @@
+body{
+    background-color: aqua;
+}
+
+:root{
+    --primary-color: rgb(190, 81, 81);
+    --secondary-color: red;
+}
+
+
+.my-class{
+    background-color: burlywood;
+}
+
+.my-class-carousel-item {
+    background-image: url("https://picsum.photos/1000/780?random=1");
+    background-color: black;
+    height: 50vh;
+    background-position: center;
+    display: block;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.my-button{
+    background-color: var(--primary-color);
+    color:white
+}
